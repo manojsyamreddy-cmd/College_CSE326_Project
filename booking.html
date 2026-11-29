@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking | Splash &amp; Thrill Park</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>🎢 Splash &amp; Thrill Park</h1>
+    <p>Theme Park &amp; Water Park · Ticket Booking and Rides Fast-Pass System</p>
+    <nav>
+      <a href="index.html">1. Tickets</a>
+      <a href="rides.html">2. Rides</a>
+      <a href="addons.html">3. Add-ons</a>
+      <a href="booking.html">4. Booking</a>
+    </nav>
+  </header>
+  <main>
+    <section id="summary">
+      <h2>4. Booking Summary</h2>
+
+      <div class="summary-wrap">
+        <article class="summary-card">
+          <h3>Your Order</h3>
+          <table>
+            <tr><th>Ticket tier</th><td id="sumTier"></td></tr>z
+            <tr><th>Visit date</th><td id="sumDate"></td></tr>
+            <tr><th>Tickets</th><td id="sumTickets"></td></tr>
+            <tr><th>Locker</th><td id="sumLocker"></td></tr>
+            <tr><th>Costume</th><td id="sumCostume"></td></tr>
+            <tr><th>Extras</th><td id="sumExtras"></td></tr>
+            <tr><th>Subtotal</th><td id="sumSubtotal"></td></tr>
+            <tr><th>GST (18%)</th><td id="sumGst"></td></tr>
+            <tr class="total"><th>Total</th><td id="sumTotal"></td></tr>
+          </table>
+          <p><a href="index.html">Change tickets</a> · <a href="addons.html">Change add-ons</a></p>
+        </article>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+          <h3>Visitor Details</h3>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" placeholder="Your name">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="10-digit mobile number">
+          </div>
+          <p id="formError" class="error" role="alert"></p>
+          <button type="submit" class="book-btn">Confirm Booking</button>
+        </form>
+      </div>
+
+      <div id="confirmation" class="confirmation" hidden></div>
+
+      <div class="next-bar">
+        <a class="btn-link back" href="addons.html">← Back: Add-ons</a>
+        <span></span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <address>Splash &amp; Thrill Park, Amusement Road · Phone: 1800-000-1234</address>
+    <p>© 2026 Splash &amp; Thrill Park. <small>Ride timings and wait estimates may change.</small></p>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="booking.js"></script>
+</body>
+</html>
