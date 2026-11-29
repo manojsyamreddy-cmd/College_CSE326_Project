@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tickets | Splash &amp; Thrill Park</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>🎢 Splash &amp; Thrill Park</h1>
+    <p>Theme Park &amp; Water Park · Ticket Booking and Rides Fast-Pass System</p>
+    <nav>
+      <a href="index.html">1. Tickets</a>
+      <a href="rides.html">2. Rides</a>
+      <a href="addons.html">3. Add-ons</a>
+      <a href="booking.html">4. Booking</a>
+    </nav>
+  </header>
+  <main>
+    <section id="tickets">
+      <h2>1. Choose Your Ticket</h2>
+      <p class="page-intro">Select one ticket tier. <strong>Important:</strong> Child / Senior concession needs valid age proof at the gate.</p>
+
+      <div class="ticket-grid" id="ticketGrid">
+        <label class="ticket-card" for="tier-regular">
+          <input type="radio" name="tier" id="tier-regular" value="regular" checked>
+          <article>
+            <h3>Regular Day Pass</h3>
+            <p class="price">₹1,200 <small>per person</small></p>
+            <ul>
+              <li>Entry to theme park &amp; water park</li>
+              <li>Standard ride queues</li>
+              <li>Valid for one day</li>
+            </ul>
+          </article>
+        </label>
+
+        <label class="ticket-card" for="tier-concession">
+          <input type="radio" name="tier" id="tier-concession" value="concession">
+          <article>
+            <h3>Child / Senior Concession</h3>
+            <p class="price"><del>₹1,200</del> <ins>₹700</ins> <small>per person</small></p>
+            <ul>
+              <li>Age 3–12 or 60+ years</li>
+              <li>Standard ride queues</li>
+              <li>Age proof required at gate</li>
+            </ul>
+          </article>
+        </label>
+
+        <label class="ticket-card vip" for="tier-vip">
+          <input type="radio" name="tier" id="tier-vip" value="vip">
+          <article>
+            <h3>⚡ VIP Express Fast-Pass</h3>
+            <p class="price">₹2,500 <small>per person</small></p>
+            <ul>
+              <li><mark>Skip-the-line</mark> on all rides</li>
+              <li>Wait times cut by about 80%</li>
+              <li>Priority entry gate</li>
+            </ul>
+          </article>
+        </label>
+      </div>
+
+      <form class="visit-form" onsubmit="return false">
+        <div class="field">
+          <label for="visitDate">Visit date</label>
+          <input type="date" id="visitDate">
+        </div>
+        <div class="field">
+          <label for="qty">Number of tickets (1-10)</label>
+          <input type="number" id="qty" min="1" max="10" value="1">
+        </div>
+      </form>
+
+      <p class="mini-summary" id="miniSummary"></p>
+
+      <div class="next-bar">
+        <span></span>
+        <a class="btn-link" href="rides.html">Next: Choose Rides →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <address>Splash &amp; Thrill Park, Amusement Road · Phone: 1800-000-1234</address>
+    <p>© 2026 Splash &amp; Thrill Park. <small>Ride timings and wait estimates may change.</small></p>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="tickets.js"></script>
+</body>
+</html>
