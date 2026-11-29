@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add-ons | Splash &amp; Thrill Park</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>🎢 Splash &amp; Thrill Park</h1>
+    <p>Theme Park &amp; Water Park · Ticket Booking and Rides Fast-Pass System</p>
+    <nav>
+      <a href="index.html">1. Tickets</a>
+      <a href="rides.html">2. Rides</a>
+      <a href="addons.html">3. Add-ons</a>
+      <a href="booking.html">4. Booking</a>
+    </nav>
+  </header>
+  <main>
+    <section id="addons">
+      <h2>3. Water Park Add-ons</h2>
+      <p class="page-intro">Locker and costume rental for the wave pool. Each add-on is priced <strong>per person</strong> per day.</p>
+
+      <div class="addon-grid">
+        <fieldset>
+          <legend>🔒 Locker</legend>
+          <label><input type="radio" name="locker" value="0" checked> No locker – ₹0</label>
+          <label><input type="radio" name="locker" value="150"> Small locker – ₹150</label>
+          <label><input type="radio" name="locker" value="300"> Large locker – ₹300</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>👙 Costume Rental</legend>
+          <label><input type="radio" name="costume" value="0" checked> No costume – ₹0</label>
+          <label><input type="radio" name="costume" value="200"> Swimsuit / trunks – ₹200</label>
+          <label><input type="radio" name="costume" value="350"> Full swim set (+ cap &amp; towel) – ₹350</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>🌊 Wave Pool Extras</legend>
+          <label><input type="checkbox" name="extra" value="100" data-name="Tube / float"> Tube / float rental – ₹100</label>
+          <label><input type="checkbox" name="extra" value="120" data-name="Life jacket"> Life jacket – ₹120</label>
+          <small>Locker &amp; costume are used with the Wave Pool.</small>
+        </fieldset>
+      </div>
+
+      <p class="mini-summary" id="miniSummary"></p>
+
+      <div class="next-bar">
+        <a class="btn-link back" href="rides.html">← Back: Rides</a>
+        <a class="btn-link" href="booking.html">Next: Booking →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <address>Splash &amp; Thrill Park, Amusement Road · Phone: 1800-000-1234</address>
+    <p>© 2026 Splash &amp; Thrill Park. <small>Ride timings and wait estimates may change.</small></p>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="addons.js"></script>
+</body>
+</html>
