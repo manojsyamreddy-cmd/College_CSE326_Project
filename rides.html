@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rides | Splash &amp; Thrill Park</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>🎢 Splash &amp; Thrill Park</h1>
+    <p>Theme Park &amp; Water Park · Ticket Booking and Rides Fast-Pass System</p>
+    <nav>
+      <a href="index.html">1. Tickets</a>
+      <a href="rides.html">2. Rides</a>
+      <a href="addons.html">3. Add-ons</a>
+      <a href="booking.html">4. Booking</a>
+    </nav>
+  </header>
+  <main>
+    <section id="rides">
+      <h2>2. Rides Catalog</h2>
+      <p class="page-intro">Filter by category, check the height limit and see live wait times. Click <em>View details</em> on any ride.</p>
+
+      <div class="controls">
+        <div class="filters" id="categoryFilters" role="group" aria-label="Ride categories">
+          <button class="filter-btn active" data-category="all">All Rides</button>
+          <button class="filter-btn" data-category="thrill">Thrill Roller Coasters</button>
+          <button class="filter-btn" data-category="family">Family Rides</button>
+          <button class="filter-btn" data-category="water">Water Slides</button>
+          <button class="filter-btn" data-category="kids">Kids Zone</button>
+        </div>
+
+        <div class="field">
+          <label for="heightInput">Your height (cm) – check eligibility</label>
+          <input type="number" id="heightInput" min="50" max="220" placeholder="e.g. 130">
+        </div>
+
+        <div class="field">
+          <label for="thrillFilter">Thrill level</label>
+          <select id="thrillFilter">
+            <option value="all">All levels</option>
+            <option value="Mild">Mild</option>
+            <option value="Medium">Medium</option>
+            <option value="Extreme">Extreme</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="tierNotice" class="notice"></p>
+      <p id="rideCount" class="count"></p>
+
+      <div class="ride-grid" id="rideGrid"></div>
+
+      <div class="next-bar">
+        <a class="btn-link back" href="index.html">← Back: Tickets</a>
+        <a class="btn-link" href="addons.html">Next: Add-ons →</a>
+      </div>
+    </section>
+
+    <aside id="rideDetail" class="detail-card" hidden>
+      <button id="closeDetail" class="close-btn" aria-label="Close ride details">✕</button>
+      <h2 id="detailName"></h2>
+      <p id="detailDesc"></p>
+      <table>
+        <tr><th>Category</th><td id="detailCategory"></td></tr>
+        <tr><th>Minimum height</th><td id="detailHeight"></td></tr>
+        <tr><th>Thrill level</th><td id="detailThrill"></td></tr>
+        <tr><th>Estimated wait</th><td id="detailWait"></td></tr>
+        <tr><th>Your eligibility</th><td id="detailEligible"></td></tr>
+      </table>
+      <p><small>Safety: Ride staff may re-measure height at the entrance.</small></p>
+    </aside>
+  </main>
+
+  <footer>
+    <address>Splash &amp; Thrill Park, Amusement Road · Phone: 1800-000-1234</address>
+    <p>© 2026 Splash &amp; Thrill Park. <small>Ride timings and wait estimates may change.</small></p>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="rides.js"></script>
+</body>
+</html>
